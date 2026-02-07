@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Ельзат</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="#home">ГЛАВНАЯ</a>
+            <a href="#about">ОБО МНЕ</a>
+            <a href="#resume">РЕЗЮМЕ</a>
+            <a href="#work">РАБОТА</a>
+        </div>
+    </nav>
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Привет! Я Ельзат</h1>
+            <p class="hero-subtitle">
+                Соцсети, веб-баннеры, презентации, печать и др.<br>
+                Работаю по ТЗ и брендбуку, сдаю в срок. Делаю понятный, аккуратный дизайн под задачи бизнеса.
+            </p>
+
+            <div class="social-links-main">
+                <a href="https://t.me/Yelzik" target="_blank" class="social-icon telegram">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="https://wa.me/77055934983" target="_blank" class="social-icon whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-photo">
+                    <img src="avatar.jpg" alt="Ельзат">
+                </div>
+
+                <div class="about-info">
+                    <h2>Обо мне</h2>
+                    <p>
+                        Графический дизайнер, ориентированный на digital и печать.<br>
+                        Делаю посты для соцсетей, веб-баннеры, презентации, полиграфию и другие графические материалы.<br>
+                    </p>
+
+                    <div class="contacts">
+                        <h3>Контакты</h3>
+                        <p>+7 705 593 49 83</p>
+                        <p>bolatelzat80@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="cv-links">
+                    <a href="Резюме/Болат Ельзат.pdf" class="cv-btn pdf" download>
+                        <i class="far fa-file-pdf"></i>
+                        <span>PDF формат</span>
+                    </a>
+                    <a href="Резюме/Болат Ельзат.docx" class="cv-btn word" download>
+                        <i class="far fa-file-word"></i>
+                        <span>Word (DOCX)</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="resume" class="resume-section">
+        <div class="container">
+            <div class="resume-row">
+                <div class="side-header">
+                    <h2 class="side-title">ОБРАЗОВАНИЕ</h2>
+                </div>
+                <div class="content-block">
+                    <h3>Университет «Туран»</h3>
+                    <p class="label">Специальность: программирование</p>
+                    <p>Обучение в сфере цифровых продуктов: основы разработки, интерфейсов и работы с веб-средой. Полученные знания помогают создавать дизайн, который удобно реализуется в реальных проектах.</p>
+                </div>
+            </div>
+            <div class="resume-row">
+                <div class="side-header">
+                    <h2 class="side-title">НАВЫКИ</h2>
+                </div>
+                <div class="content-block">
+                    <p class="label">Профессиональные инструменты:</p>
+                    <div class="skill-item">
+                        <label>ADOBE PHOTOSHOP</label>
+                        <div class="bar"><div class="fill" style="--w: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <label>ADOBE ILLUSTRATOR</label>
+                        <div class="bar"><div class="fill" style="--w: 30%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <label>CORELDRAW</label>
+                        <div class="bar"><div class="fill" style="--w: 75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <label>FIGMA</label>
+                        <div class="bar"><div class="fill" style="--w: 40%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <label>HTML / ОСНОВЫ ВЁРСТКИ</label>
+                        <div class="bar"><div class="fill" style="--w: 65%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="work" class="work-section">
+    <div class="container">
+        <h2>МОИ РАБОТЫ</h2>
+        <!-- Фильтр по категориям -->
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="banners">Баннеры</button>
+            <button class="filter-btn" data-filter="social">Соцсети / Посты</button>
+            <button class="filter-btn" data-filter="presentations">Презентации</button>
+            <button class="filter-btn" data-filter="polygraphy">Веб-сайты</button>
+            <button class="filter-btn" data-filter="logos">Логотипы</button>
+            <!-- Добавляй новые категории сюда, если нужно -->
+        </div>
+        <!-- Сетка работ -->
+        <div class="work-grid">
+            <!-- Пример работы 1 -->
+            <div class="work-item" 
+                 data-category="banners"
+                 data-title="Баннер для интернет-магазина"
+                 data-main-img="3.jpg"
+                 data-desc="Выполнено в Adobe Photoshop и CorelDRAW. Формат: 600×200">
+                <img src="3.jpg" alt="Баннер 1">
+                <div class="work-overlay">
+                    <p>Баннер для акции</p>
+                </div>
+            </div>
+
+            <!-- Пример работы 2 -->
+            <div class="work-item" 
+                 data-category="social"
+                 data-title="Серия постов для акции"
+                 data-main-img="1.jpg"
+                 data-desc="Выполнено в Adobe Photoshop и CorelDRAW. Формат: 1080×1080">
+                <img src="1.jpg" alt="Посты 1">
+                <div class="work-overlay">
+                    <p>Соцсети / Посты</p>
+                </div>
+            </div>
+            <!-- Пример работы 3 -->
+            <div class="work-item" 
+                 data-category="polygraphy"
+                 data-title="Дизайн сайта"
+                 data-main-img="4.jpg"
+                 data-desc="Выполнено в Adobe Photoshop. Формат: 1600×3180">
+                <img src="4.jpg" alt="Дизайн сайта 1">
+                <div class="work-overlay">
+                    <p>Веб-сайты</p>
+                </div>
+            </div>
+                        <div class="work-item" 
+                 data-category="logos"
+                 data-title="Логотип"
+                 data-main-img="5.jpg"
+                 data-desc="Выполнено в CorelDRAW. Формат: 1024×1024">
+                <img src="5.jpg" alt="Логотип">
+                <div class="work-overlay">
+                    <p>Лого</p>
+                </div>
+            </div>
+            <!-- Внутри <div class="work-grid"> добавь эту карточку -->
+<div class="work-item" 
+     data-category="presentations"
+     data-title="Пример презентации"
+     data-main-img=""
+     data-desc="Выполнено в Figma. Формат: 1920×1080">
+    <div class="figma-preview-wrapper">
+        <iframe 
+            style="width: 100%; height: 100%; border: none;" 
+            src="https://embed.figma.com/slides/Oux9Gl4V1fsxYVq3GIOkuO/Untitled?node-id=1-42&embed-host=share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <div class="work-overlay">
+        <p>Пример презентации</p>
+    </div>
+</div>
+            <!-- Добавляем свои работы по этому шаблону -->
+        </div>
+    </div>
+</section>
+<!-- Модальное окно проекта -->
+<div id="projectModal" class="modal">
+    <div class="modal-content">
+        <button type="button" class="modal-close-btn">×</button>
+
+        <h3 id="modalTitle"></h3>
+
+        <div class="modal-main-image">
+            <img id="modalMainImg" src="" alt="Главное фото">
+        </div>
+
+        <div class="modal-description">
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+</div>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-icons">
+                <a href="https://vk.com/yelzik"><i class="fab fa-vk"></i></a>
+                <a href="https://www.instagram.com/yelzik_line/"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>©YELZIK 2026</p>
+        </div>
+    </footer>
+    <script>
+// Фильтрация
+document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.work-item').forEach(item => {
+            if (filter === 'all' || item.dataset.category === filter) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    });
+});
+
+// Открытие модалки
+document.querySelectorAll('.work-item').forEach(item => {
+    item.addEventListener('click', function() {
+        const modal = document.getElementById('projectModal');
+        if (!modal) return;
+
+        document.getElementById('modalTitle').textContent = this.dataset.title || 'Без названия';
+        document.getElementById('modalMainImg').src = this.dataset.mainImg || '';
+        document.getElementById('modalDesc').textContent = this.dataset.desc || 'Описание отсутствует';
+
+        modal.style.display = 'flex';
+    });
+});
+
+// Закрытие модалки
+document.querySelector('.modal-close-btn')?.addEventListener('click', () => {
+    document.getElementById('projectModal').style.display = 'none';
+});
+
+document.getElementById('projectModal')?.addEventListener('click', function(e) {
+    if (e.target === this) {
+        this.style.display = 'none';
+    }
+});
+</script>
+<script>
+// Открытие модалки
+document.querySelectorAll('.work-item').forEach(item => {
+    item.addEventListener('click', function () {
+        const modal = document.getElementById('projectModal');
+        if (!modal) return;
+
+        // Копируем превью в модалку
+        const preview = this.querySelector('.work-preview');
+        const modalPreview = document.querySelector('#projectModal .modal-main-preview');
+        modalPreview.innerHTML = ''; // очищаем
+
+        if (preview) {
+            const clone = preview.cloneNode(true);
+            modalPreview.appendChild(clone);
+        }
+
+        // Заполняем текст
+        document.getElementById('modalTitle').textContent = this.dataset.title || 'Без названия';
+        document.getElementById('modalDesc').textContent = this.dataset.desc || 'Описание отсутствует';
+
+        // Показываем
+        modal.style.display = 'flex';
+        setTimeout(() => modal.classList.add('show'), 10);
+    });
+});
+
+// Закрытие
+document.querySelector('.modal-close-btn')?.addEventListener('click', () => {
+    const modal = document.getElementById('projectModal');
+    modal.classList.remove('show');
+    setTimeout(() => modal.style.display = 'none', 400);
+});
+
+document.getElementById('projectModal')?.addEventListener('click', function(e) {
+    if (e.target === this) {
+        this.classList.remove('show');
+        setTimeout(() => this.style.display = 'none', 400);
+    }
+});
+</script>
+</body>
+</html>
